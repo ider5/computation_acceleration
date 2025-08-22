@@ -1,1 +1,5 @@
-/target
+# Ignore the entire target directory
+/target/*
+
+# But make an exception for the criterion reports
+!/target/criterion/
