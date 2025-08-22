@@ -1,0 +1,16 @@
+[package]
+name = "computation_acceleration"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+num-complex = "0.4"
+rayon = "1.5"
+wide = "0.7"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "mandelbrot_benches"
+harness = false
